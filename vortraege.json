@@ -1,0 +1,83 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "Frege： Sense, Reference and ＂The Thought＂",
+  "video_id": "LYxzt92CQOg",
+  "dauer_s": 3461,
+  "datei": "vortraege/001-frege-sense-reference-and-the-thought.md",
+  "rohdaten": "rohdaten/001-frege-sense-reference-and-the-thought.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "Russell： On Denoting",
+  "video_id": "dJ2DSqBwfHw",
+  "dauer_s": 2093,
+  "datei": "vortraege/002-russell-on-denoting.md",
+  "rohdaten": "rohdaten/002-russell-on-denoting.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "Donnellan： Reference and Definite Descriptions",
+  "video_id": "MWNRVJpDxgA",
+  "dauer_s": 1070,
+  "datei": "vortraege/003-donnellan-reference-and-definite-descriptions.md",
+  "rohdaten": "rohdaten/003-donnellan-reference-and-definite-descriptions.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "John Searle： Proper Names",
+  "video_id": "m4LWBRKoqVU",
+  "dauer_s": 1424,
+  "datei": "vortraege/004-john-searle-proper-names.md",
+  "rohdaten": "rohdaten/004-john-searle-proper-names.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "Kripke on Proper Names",
+  "video_id": "g-fXxfOZNnU",
+  "dauer_s": 3228,
+  "datei": "vortraege/005-kripke-on-proper-names.md",
+  "rohdaten": "rohdaten/005-kripke-on-proper-names.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "H.P. Grice on Meaning",
+  "video_id": "fM5BdklrupE",
+  "dauer_s": 3018,
+  "datei": "vortraege/006-h-p-grice-on-meaning.md",
+  "rohdaten": "rohdaten/006-h-p-grice-on-meaning.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "A.J. Ayer and Logical Positivism",
+  "video_id": "Rjl8YiBzQAc",
+  "dauer_s": 3252,
+  "datei": "vortraege/007-a-j-ayer-and-logical-positivism.md",
+  "rohdaten": "rohdaten/007-a-j-ayer-and-logical-positivism.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "Quine： Two Dogmas of Empiricism",
+  "video_id": "E7b_lEFCNe4",
+  "dauer_s": 4205,
+  "datei": "vortraege/008-quine-two-dogmas-of-empiricism.md",
+  "rohdaten": "rohdaten/008-quine-two-dogmas-of-empiricism.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "The Later Wittgenstein",
+  "video_id": "UwUrX_VOBcQ",
+  "dauer_s": 4440,
+  "datei": "vortraege/009-the-later-wittgenstein.md",
+  "rohdaten": "rohdaten/009-the-later-wittgenstein.json",
+  "sammeldatei": "lesen/001-009.md"
+ }
+]
